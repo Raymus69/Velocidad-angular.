@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:d="http://xamarin.com/schemas/2014/forms/design"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             x:Class="APC.MainPage"
+             Visual="Material"
+             BackgroundColor="#1B1A19">
+ <ScrollView>
+    
+    <StackLayout VerticalOptions="Center"
+                 HorizontalOptions="Center"
+                 WidthRequest="310"
+                 >
+        <!-- Place new controls here -->
+        <Label Text="Análisis de posición" 
+               FontAttributes="Bold"
+               FontSize="40"
+               HorizontalTextAlignment="Center"
+               TextColor="#FF7800"
+               />
+        
+        <Label>
+                    
+        </Label>
+
+        <Label Text="Dos longitudes desconocidos (R3 Y R4)" 
+            FontAttributes="Bold"
+            FontSize="20"
+            HorizontalTextAlignment="Center"
+            TextColor="White"
+            />
+
+        <Label TextColor="#FF7800">
+
+          Longitud
+        </Label>
+
+
+        <Entry Placeholder="r1" x:Name="R1"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+        <Entry Placeholder="r2" x:Name="R2"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+        <Label>
+
+        </Label>
+
+        <Label TextColor="#FF7800">
+            Theta - radianes
+        </Label>
+        <Label TextColor="#FF7800">
+            Sección fraccional en número decimal
+        </Label>
+
+        <Entry Placeholder="θ1" x:Name="Angulo1"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+        <Entry Placeholder="θ2" x:Name="Angulo2"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+        <Entry Placeholder="θ3" x:Name="Angulo3"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+        <Entry Placeholder="θ4" x:Name="Angulo4"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+        <Button Text="Calcular" Clicked="Button_Clicked"
+                BackgroundColor="#FF7800"/>
+
+        <Label>
+
+        </Label>
+
+        <Label TextColor="#FF7800">
+
+            Resultado
+        </Label>
+
+        <Label TextColor="#707070" HorizontalTextAlignment="Center">
+                R3
+        </Label>
+
+        <Entry Placeholder="R3" PlaceholderColor="White"  TextColor="White" BackgroundColor="#FF7800" x:Name="R3"
+               IsReadOnly="true"/>
+
+        <Label TextColor="#707070" HorizontalTextAlignment="Center">
+                R4
+        </Label>
+
+            <Entry Placeholder="R4" PlaceholderColor="White"  TextColor="White" BackgroundColor="#FF7800" x:Name="R4"
+               IsReadOnly="true"/>
+
+    </StackLayout>
+     
+ </ScrollView>
+
+</ContentPage>
+
